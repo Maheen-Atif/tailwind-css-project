@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="bg-gray-200">
+    <div>
+      <nav
+        class="p-3 flex justify-between items-center border-y-2 border-gray-200 bg-white"
+      >
+        <div>
+          <a href="index.html"
+            ><i
+              class="fa-solid fa-cart-shopping text-blue-500 m-[5px] text-2xl"
+            ></i
+            ><span class="text-2xl text-black font-bold p-2 hidden lg:inline">
+              E-Commerce</span
+            ></a
+          >
+        </div>
+        <div class="lg:flex hidden gap-6">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <a href="cart.html"
+            ><i class="fa-solid fa-cart-shopping text-2xl m-[5px]"></i
+          ></a>
+          <a href="wishlist.html"
+            ><i class="fa-solid fa-hand-holding-heart text-2xl m-[5px]"></i
+          ></a>
+          <a href="admin.html"
+            ><button
+              class="bg-blue-500 text-white p-2 rounded-lg m-[5px] hidden lg:inline"
+            >
+              Admin Dashboard
+            </button></a
+          >
+          <div class="inline lg:hidden">
+            <button>
+              <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+          </div>
+        </div>
+      </nav>
+      <section>
+        <h1 class="text-3xl font-bold text-center p-[15px]">Your Cart</h1>
+        <div class="overflow-x-auto">
+          <div class="bg-white p-[20px] shadow-lg">
+            <table class="w-full">
+              <thead>
+                <tr class="bg-gray-200">
+                  <th class="p-3 text-center border-r border-white">Image</th>
+                  <th class="p-3 text-center border-r border-white">Title</th>
+                  <th class="p-3 text-center border-r border-white">Price</th>
+                  <th class="p-3 text-center border-r border-white">
+                    Quantity
+                  </th>
+                  <th class="p-3 text-center border-r border-white">
+                    Sub-Total
+                  </th>
+                  <th class="p-3 text-center">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td
+                    class="flex justify-center items-center p-1.5 border-r border-gray-200 border-b border-l"
+                  >
+                    <img
+                      class="w-16"
+                      src="images/picture5.png" alt="pic"
+                    />
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-r border-gray-200 border-b border-l"
+                  >
+                    White Gold Plated Pr
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-gray-200 border-b border-l"
+                  >
+                    $15.99
+                  </td>
+                  <td class="border-l border-gray-200 border-b p-1.5">
+                    <div class="flex justify-center items-center gap-[8px]">
+                      <button class="px-2 py-1 bg-gray-200 rounded-lg">
+                        +
+                      </button>
+                      <p>1</p>
+                      <button class="bg-gray-200 rounded-lg px-2 py-1">
+                        -
+                      </button>
+                    </div>
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-gray-200 border-b border-l"
+                  >
+                    $15.99
+                  </td>
+                  <td class="p-1.5 border-r border-gray-200 border-b border-l">
+                    <div class="text-center">
+                      <button class="bg-red-500 text-white px-4 py-1 rounded">
+                        Remove
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="flex justify-center items-center p-1.5 border-r border-gray-200 border-b border-l"
+                  >
+                    <img
+                      class="w-16"
+                      src="images/picture2.png" alt="pic"
+                    />
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-r border-gray-200 border-b border-l"
+                  >
+                    Mens Casual Premium
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-gray-200 border-b border-l"
+                  >
+                    $22.3
+                  </td>
+                  <td class="border-l border-gray-200 border-b p-1.5">
+                    <div class="flex justify-center items-center gap-[8px]">
+                      <button class="px-2 py-1 bg-gray-200 rounded-lg">
+                        +
+                      </button>
+                      <p>1</p>
+                      <button class="bg-gray-200 rounded-lg px-2 py-1">
+                        -
+                      </button>
+                    </div>
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-gray-200 border-b border-l"
+                  >
+                    $22.3
+                  </td>
+                  <td class="p-1.5 border-r border-gray-200 border-b border-l">
+                    <div class="text-center">
+                      <button class="bg-red-500 text-white px-4 py-1 rounded">
+                        Remove
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    class="flex justify-center items-center p-1.5 border-r border-gray-200 border-b border-l"
+                  >
+                    <img
+                      class="w-16"
+                      src="images/picture3.png" alt="pic"
+                    />
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-r border-gray-200 border-b border-l"
+                  >
+                    Mens Cotton Jacket
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-gray-200 border-b border-l"
+                  >
+                    $55.99
+                  </td>
+                  <td class="border-l border-gray-200 border-b p-1.5">
+                    <div class="flex justify-center items-center gap-[8px]">
+                      <button class="px-2 py-1 bg-gray-200 rounded-lg">
+                        +
+                      </button>
+                      <p>1</p>
+                      <button class="bg-gray-200 rounded-lg px-2 py-1">
+                        -
+                      </button>
+                    </div>
+                  </td>
+                  <td
+                    class="text-center p-1.5 border-gray-200 border-b border-l"
+                  >
+                    $55.99
+                  </td>
+                  <td class="p-1.5 border-r border-gray-200 border-b border-l">
+                    <div class="text-center">
+                      <button class="bg-red-500 text-white px-4 py-1 rounded">
+                        Remove
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="flex justify-between m-[8px]">
+              <p class="font-semibold">Total : $119.94</p>
+              <a href="checkout.html"
+                ><button class="bg-blue-500 rounded-lg p-[8px] text-white">
+                  Checkout
+                </button></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer class="bg-blue-950 mt-[50px]">
+        <div class="flex justify-between p-[30px] flex-wrap">
+          <div class="w-[90%] sm:w-[40%] lg:w-[22%] pt-[10px]">
+            <h1 class="text-xl font-bold text-white">E-Commerce</h1>
+            <p class="text-white">
+              Your one-stop shop for the latest trends in fashion, electronics,
+              and lifestyle. Shop smart. Shop easy.
+            </p>
+          </div>
+          <div class="w-[90%] sm:w-[40%] lg:w-[22%] pt-[10px]">
+            <h1 class="text-xl font-bold text-white">Quick Links</h1>
+            <ul class="text-white">
+              <li>Home</li>
+              <li>About</li>
+              <li>Contact</li>
+              <li>Dashboard</li>
+            </ul>
+          </div>
+          <div class="w-[90%] sm:w-[40%] lg:w-[22%] pt-[10px]">
+            <h1 class="text-xl font-bold text-white">Customer Service</h1>
+            <ul class="text-white">
+              <li>Privacy Policy</li>
+              <li>Terms and Conditionss</li>
+              <li>Help and Support</li>
+            </ul>
+          </div>
+          <div class="w-[90%] sm:w-[40%] lg:w-[22%] pt-[10px]">
+            <h1 class="text-xl font-bold text-white">Contact Us</h1>
+            <ul class="text-white">
+              <li>
+                <i class="fa-solid fa-location-dot"></i> lahore , Pakistan
+              </li>
+              <li><i class="fa-solid fa-envelope"></i> support@gmail.com</li>
+              <li><i class="fa-solid fa-phone"></i> +92 312 3456789</li>
+            </ul>
+          </div>
+        </div>
+        <p class="text-center text-white border-t-2 border-white p-[30px]">
+          © 2025 E-Commerce. All rights reserved.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
