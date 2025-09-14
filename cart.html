@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Your Cart - E-Commerce</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link
       rel="stylesheet"
@@ -12,6 +12,7 @@
   </head>
   <body class="bg-gray-200">
     <div>
+
       <nav
         class="p-3 flex justify-between items-center border-y-2 border-gray-200 bg-white"
       >
@@ -30,10 +31,10 @@
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
         </div>
-        <div>
-          <a href="cart.html"
+        <div class="flex items-center">
+          <a href="cart.html" class="relative"
             ><i class="fa-solid fa-cart-shopping text-2xl m-[5px]"></i
-          ></a>
+            ></a>
           <a href="wishlist.html"
             ><i class="fa-solid fa-hand-holding-heart text-2xl m-[5px]"></i
           ></a>
@@ -51,10 +52,18 @@
           </div>
         </div>
       </nav>
-      <section>
+
+      <div class="hidden bg-white p-4 lg:hidden">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin Dashboard</a>
+      </div>
+
+      <section class="p-4">
         <h1 class="text-3xl font-bold text-center p-[15px]">Your Cart</h1>
-        <div class="overflow-x-auto">
-          <div class="bg-white p-[20px] shadow-lg">
+        <div class="hidden md:block overflow-x-auto">
+          <div class="bg-white p-[20px] shadow-lg rounded-lg">
             <table class="w-full">
               <thead>
                 <tr class="bg-gray-200">
@@ -77,7 +86,7 @@
                   >
                     <img
                       class="w-16"
-                      src="images/picture5.png" alt="pic"
+                      src="images/picture5.png" alt="White Gold Plated Product"
                     />
                   </td>
                   <td
@@ -120,7 +129,7 @@
                   >
                     <img
                       class="w-16"
-                      src="images/picture2.png" alt="pic"
+                      src="images/picture2.png" alt="Mens Casual Premium"
                     />
                   </td>
                   <td
@@ -163,7 +172,7 @@
                   >
                     <img
                       class="w-16"
-                      src="images/picture3.png" alt="pic"
+                      src="images/picture3.png" alt="Mens Cotton Jacket"
                     />
                   </td>
                   <td
@@ -202,46 +211,132 @@
                 </tr>
               </tbody>
             </table>
-            <div class="flex justify-between m-[8px]">
-              <p class="font-semibold">Total : $119.94</p>
+            <div class="flex justify-between m-[8px] mt-6">
+              <p class="font-semibold text-lg">Total : $119.94</p>
               <a href="checkout.html"
-                ><button class="bg-blue-500 rounded-lg p-[8px] text-white">
+                ><button class="bg-blue-500 rounded-lg p-[8px] text-white hover:bg-blue-600 transition">
                   Checkout
                 </button></a
               >
             </div>
           </div>
         </div>
+        
+        <div class="md:hidden space-y-4">
+          <div class="bg-white p-4 rounded-lg shadow-lg">
+            <div class="flex justify-between items-start">
+              <img class="w-20 h-20 object-contain" src="images/picture5.png" alt="White Gold Plated Product">
+              <button class="bg-red-500 text-white px-3 py-1 rounded text-sm">
+                Remove
+              </button>
+            </div>
+            <div class="mt-2">
+              <h3 class="font-semibold">White Gold Plated Pr</h3>
+              <p class="text-gray-600">$15.99</p>
+              <div class="flex items-center mt-2">
+                <span class="mr-2">Quantity:</span>
+                <div class="flex items-center gap-2">
+                  <button class="px-2 py-1 bg-gray-200 rounded-lg">-</button>
+                  <span>1</span>
+                  <button class="px-2 py-1 bg-gray-200 rounded-lg">+</button>
+                </div>
+              </div>
+              <div class="mt-2 font-semibold">
+                Subtotal: $15.99
+              </div>
+            </div>
+          </div>
+          <div class="bg-white p-4 rounded-lg shadow-lg">
+            <div class="flex justify-between items-start">
+              <img class="w-20 h-20 object-contain" src="images/picture2.png" alt="Mens Casual Premium">
+              <button class="bg-red-500 text-white px-3 py-1 rounded text-sm">
+                Remove
+              </button>
+            </div>
+            <div class="mt-2">
+              <h3 class="font-semibold">Mens Casual Premium</h3>
+              <p class="text-gray-600">$22.3</p>
+              <div class="flex items-center mt-2">
+                <span class="mr-2">Quantity:</span>
+                <div class="flex items-center gap-2">
+                  <button class="px-2 py-1 bg-gray-200 rounded-lg">-</button>
+                  <span>1</span>
+                  <button class="px-2 py-1 bg-gray-200 rounded-lg">+</button>
+                </div>
+              </div>
+              <div class="mt-2 font-semibold">
+                Subtotal: $22.3
+              </div>
+            </div>
+          </div>
+          
+          <!-- Cart Item 3 -->
+          <div class="bg-white p-4 rounded-lg shadow-lg">
+            <div class="flex justify-between items-start">
+              <img class="w-20 h-20 object-contain" src="images/picture3.png" alt="Mens Cotton Jacket">
+              <button class="bg-red-500 text-white px-3 py-1 rounded text-sm">
+                Remove
+              </button>
+            </div>
+            <div class="mt-2">
+              <h3 class="font-semibold">Mens Cotton Jacket</h3>
+              <p class="text-gray-600">$55.99</p>
+              <div class="flex items-center mt-2">
+                <span class="mr-2">Quantity:</span>
+                <div class="flex items-center gap-2">
+                  <button class="px-2 py-1 bg-gray-200 rounded-lg">-</button>
+                  <span>1</span>
+                  <button class="px-2 py-1 bg-gray-200 rounded-lg">+</button>
+                </div>
+              </div>
+              <div class="mt-2 font-semibold">
+                Subtotal: $55.99
+              </div>
+            </div>
+          </div>
+          
+          <!-- Total and Checkout -->
+          <div class="bg-white p-4 rounded-lg shadow-lg mt-4">
+            <div class="flex justify-between items-center">
+              <p class="font-semibold text-lg">Total: $119.94</p>
+              <a href="checkout.html">
+                <button class="bg-blue-500 rounded-lg p-2 text-white hover:bg-blue-600 transition">
+                  Checkout
+                </button>
+              </a>
+            </div>
+          </div>
+        </div>
       </section>
       <footer class="bg-blue-950 mt-[50px]">
         <div class="flex justify-between p-[30px] flex-wrap">
-          <div class="w-[90%] sm:w-[40%] lg:w-[22%] pt-[10px]">
+          <div class="w-full sm:w-[48%] lg:w-[22%] pt-[10px] mb-4">
             <h1 class="text-xl font-bold text-white">E-Commerce</h1>
-            <p class="text-white">
+            <p class="text-white mt-2">
               Your one-stop shop for the latest trends in fashion, electronics,
               and lifestyle. Shop smart. Shop easy.
             </p>
           </div>
-          <div class="w-[90%] sm:w-[40%] lg:w-[22%] pt-[10px]">
+          <div class="w-full sm:w-[48%] lg:w-[22%] pt-[10px] mb-4">
             <h1 class="text-xl font-bold text-white">Quick Links</h1>
-            <ul class="text-white">
-              <li>Home</li>
-              <li>About</li>
-              <li>Contact</li>
-              <li>Dashboard</li>
+            <ul class="text-white mt-2 space-y-1">
+              <li><a href="index.html" class="hover:underline">Home</a></li>
+              <li><a href="about.html" class="hover:underline">About</a></li>
+              <li><a href="contact.html" class="hover:underline">Contact</a></li>
+              <li><a href="admin.html" class="hover:underline">Dashboard</a></li>
             </ul>
           </div>
-          <div class="w-[90%] sm:w-[40%] lg:w-[22%] pt-[10px]">
+          <div class="w-full sm:w-[48%] lg:w-[22%] pt-[10px] mb-4">
             <h1 class="text-xl font-bold text-white">Customer Service</h1>
-            <ul class="text-white">
-              <li>Privacy Policy</li>
-              <li>Terms and Conditionss</li>
-              <li>Help and Support</li>
+            <ul class="text-white mt-2 space-y-1">
+              <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+              <li><a href="#" class="hover:underline">Terms and Conditions</a></li>
+              <li><a href="#" class="hover:underline">Help and Support</a></li>
             </ul>
           </div>
-          <div class="w-[90%] sm:w-[40%] lg:w-[22%] pt-[10px]">
+          <div class="w-full sm:w-[48%] lg:w-[22%] pt-[10px] mb-4">
             <h1 class="text-xl font-bold text-white">Contact Us</h1>
-            <ul class="text-white">
+            <ul class="text-white mt-2 space-y-2">
               <li>
                 <i class="fa-solid fa-location-dot"></i> lahore , Pakistan
               </li>
@@ -250,10 +345,12 @@
             </ul>
           </div>
         </div>
-        <p class="text-center text-white border-t-2 border-white p-[30px]">
+        <p class="text-center text-white border-t border-white p-[30px]">
           © 2025 E-Commerce. All rights reserved.
         </p>
       </footer>
     </div>
+    
+    
   </body>
 </html>
